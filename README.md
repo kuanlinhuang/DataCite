@@ -1,6 +1,6 @@
-# DataCite: LLM-based classifier to identify papers whose primary citation impact is via data reuse
+# DRPaper: LLM-based classifier to identify papers whose primary citation impact is via data reuse
 
-DataCite is a tool designed to identify research papers where the primary scientific contribution and citation impact are driven by data reuse rather than traditional analysis. This repository contains the code and models used to classify these papers.
+DRPaper is a tool designed to identify research papers where the primary scientific contribution and citation impact are driven by data reuse rather than traditional analysis. This repository contains the code and models used to classify these papers.
 
 ## Overview
 This project uses fine-tuned LLMs (Large Language Models) like SciBERT and BioLinkBERT to classify papers based on their metadata and abstracts. It specifically targets edge cases where traditional models might fail, such as genomics consortia and cohort profiles.
